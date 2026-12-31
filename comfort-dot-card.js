@@ -1,5 +1,5 @@
 /*
- * Comfort Dot Card for Home Assistant — local redo v0.3.0
+ * Comfort Dot Card for Home Assistant — local redo v0.3.1
  *
  * Clean re-implementation of the Simple Air Comfort design by
  * Chykan (MankiniChykan), originally shared as YAML + Jinja macros:
@@ -14,7 +14,7 @@
  * No licence has been chosen for this card yet.
  */
 
-const CDC_VERSION = "0.3.0";
+const CDC_VERSION = "0.3.1";
 
 const DESIGNS = ["classic", "compact", "minimal", "bars",
   "gauge", "tiles", "circle-big", "row"];
