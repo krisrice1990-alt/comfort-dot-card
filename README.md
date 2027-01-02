@@ -1,7 +1,21 @@
+<div align="center">
+
 # Comfort Dot Card
 
-[![Downloads](https://img.shields.io/github/downloads/krisrice1990-alt/comfort-dot-card/total.svg)](https://github.com/krisrice1990-alt/comfort-dot-card/releases)
+### How comfortable a room feels, from temperature and humidity sensors
+
+[![Home Assistant Card](https://img.shields.io/badge/HOME%20ASSISTANT-CARD-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white&labelColor=555555)](https://www.home-assistant.io/)
+[![Latest release](https://img.shields.io/github/v/release/krisrice1990-alt/comfort-dot-card?style=for-the-badge&logo=github&logoColor=white&label=RELEASE&labelColor=555555&color=22C55E)](https://github.com/krisrice1990-alt/comfort-dot-card/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/krisrice1990-alt/comfort-dot-card/total?style=for-the-badge&logo=github&logoColor=white&label=DOWNLOADS&labelColor=555555&color=8A2BE2)](https://github.com/krisrice1990-alt/comfort-dot-card/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/krisrice1990-alt/comfort-dot-card/validate.yml?branch=main&style=for-the-badge&label=BUILD&labelColor=555555)](https://github.com/krisrice1990-alt/comfort-dot-card/actions/workflows/validate.yml)
+[![License](https://img.shields.io/github/license/krisrice1990-alt/comfort-dot-card?style=for-the-badge&labelColor=555555)](LICENSE)
+
+<!-- ha-marketplace:exclude-start -->
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=krisrice1990-alt&repository=comfort-dot-card&category=plugin)
 [![Support](https://img.shields.io/badge/support-PayPal-00457C?logo=paypal&logoColor=white)](https://paypal.me/ricearoni420)
+<!-- ha-marketplace:exclude-end -->
+
+</div>
 
 A Home Assistant dashboard card that shows how comfortable a room
 feels, from just a temperature sensor and a humidity sensor.
